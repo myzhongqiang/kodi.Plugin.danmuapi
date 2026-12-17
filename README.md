@@ -53,7 +53,7 @@
 
 ## 安装
 
-1. 把仓库里的 `service.subtitles.danmuapi` 文件夹打包成 zip（文件夹本身作为 zip 根目录）；
+1. 从 [Releases](https://github.com/myzhongqiang/kodi.Plugin.danmuapi/releases) 下载最新版 `service.subtitles.danmuapi-x.y.z.zip`；
 2. Kodi → 设置 → 插件 → 从 zip 文件安装，选择该 zip；
 3. 打开插件设置，在「连接」里填 **API 地址**：你的 danmu_api 完整地址，含 token 路径段，例如 `http://192.168.1.10:9321/你的Token` 或 `https://danmu.你的域名/你的Token`；
 4. 播放任意视频验证：开始播放后右上角应弹出「已加载 N 条弹幕」。
