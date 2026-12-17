@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="service.subtitles.danmuapi" name="Danmu API 弹幕" version="0.2.7" provider-name="Muse for Miller">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.subtitle.module" library="subtitle.py">
+    <provides>
+      <language>zh</language>
+    </provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="zh_CN">自建 danmu_api 弹幕：播放时自动匹配，或在字幕菜单手动搜索</summary>
+    <summary lang="en_GB">Danmaku from a self-hosted danmu_api: auto-match on playback, or manual search in the subtitle dialog</summary>
+    <description lang="zh_CN">对接自建的 LogVar danmu_api（兼容弹弹play 接口）。播放开始时按剧名/季/集自动匹配弹幕，下载后转成 ASS 字幕轨挂载；也可以在播放器的字幕下载菜单里手动搜索选择。需要在设置里填入你的 danmu_api 基础地址（包含 Token）。</description>
+    <description lang="en_GB">Connects Kodi to a self-hosted LogVar danmu_api (dandanplay-compatible). On playback start it matches danmaku by show/season/episode, converts them to an ASS subtitle track and attaches it. Manual search is available from the subtitle download dialog. Set your danmu_api base URL (including token) in the settings.</description>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

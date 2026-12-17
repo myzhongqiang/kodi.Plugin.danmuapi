@@ -1,0 +1,14 @@
+v0.2.4 (2026-12-07)
+- Fix fetch failures on Detective Conan: danmu_api match can take 40+ s for long-running shows, over the old 25 s timeout; match now allows 120 s and retries once on timeout, search/comment allow 60 s
+- Fix movie matching for decorated titles: candidates now include cleaned variants (theatrical suffix / resolution tags removed, bare title), verified live against a real danmu_api (Conan Movie 29 matched, 502 danmu)
+- Opacity hardened: alpha is now also baked into every dialogue line and applied to server-provided ASS, not only into the style
+v0.2.3 (2026-12-07)
+- New Display option: danmu opacity; display settings included in cache key
+v0.2.2 (2026-12-07)
+- Display settings: many more choices (71 options)
+v0.2.1 (2026-12-07)
+- Fix Display settings showing Kodi core strings instead of numbers
+v0.2.0 (2026-12-07)
+- Fix mojibake on Android TV: ASS files written as UTF-8 with BOM; sliders replaced with list choices
+v0.1.0 (2026-12-07)
+- First release

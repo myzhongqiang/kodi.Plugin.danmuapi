@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<settings version="1">
+  <section id="service.subtitles.danmuapi">
+    <category id="general" label="32020">
+      <group id="1">
+        <setting id="api_url" type="string" label="32021">
+          <default />
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string">
+            <heading>32022</heading>
+          </control>
+        </setting>
+        <setting id="auto_enable" type="boolean" label="32023">
+          <default>true</default>
+          <control type="toggle" />
+        </setting>
+        <setting id="show_notice" type="boolean" label="32024">
+          <default>true</default>
+          <control type="toggle" />
+        </setting>
+      </group>
+    </category>
+    <category id="display" label="32030">
+      <group id="1">
+        <setting id="font_size" type="integer" label="32031">
+          <default>52</default>
+          <constraints>
+            <options>
+              <option label="32101">28</option><option label="32102">32</option><option label="32103">36</option><option label="32104">40</option><option label="32105">44</option><option label="32106">48</option><option label="32107">52</option><option label="32108">56</option><option label="32109">60</option><option label="32110">64</option><option label="32111">68</option><option label="32112">72</option><option label="32113">80</option><option label="32114">88</option><option label="32115">96</option></options>
+          </constraints>
+          <control type="list" format="integer" />
+        </setting>
+        <setting id="scroll_seconds" type="integer" label="32032">
+          <default>12</default>
+          <constraints>
+            <options>
+              <option label="32121">6</option><option label="32122">8</option><option label="32123">9</option><option label="32124">10</option><option label="32125">11</option><option label="32126">12</option><option label="32127">13</option><option label="32128">14</option><option label="32129">15</option><option label="32130">16</option><option label="32131">18</option><option label="32132">20</option></options>
+          </constraints>
+          <control type="list" format="integer" />
+        </setting>
+        <setting id="max_rows" type="integer" label="32033">
+          <default>18</default>
+          <constraints>
+            <options>
+              <option label="32036">0</option><option label="32157">3</option><option label="32158">4</option><option label="32142">5</option><option label="32143">8</option><option label="32144">10</option><option label="32145">12</option><option label="32146">14</option><option label="32147">16</option><option label="32148">18</option><option label="32149">20</option><option label="32150">22</option><option label="32151">24</option><option label="32152">26</option><option label="32153">28</option><option label="32154">30</option><option label="32155">35</option><option label="32156">40</option></options>
+          </constraints>
+          <control type="list" format="integer" />
+        </setting>
+        <setting id="area_percent" type="integer" label="32034">
+          <default>100</default>
+          <constraints>
+            <options>
+              <option label="32161">30</option><option label="32162">40</option><option label="32163">50</option><option label="32164">60</option><option label="32165">70</option><option label="32166">75</option><option label="32167">80</option><option label="32168">90</option><option label="32169">100</option></options>
+          </constraints>
+          <control type="list" format="integer" />
+        </setting>
+        <setting id="opacity_percent" type="integer" label="32037"><default>100</default><constraints><options><option label="32201">100</option><option label="32202">95</option><option label="32203">90</option><option label="32204">85</option><option label="32205">80</option><option label="32206">75</option><option label="32207">70</option><option label="32208">60</option><option label="32209">50</option><option label="32210">40</option><option label="32211">30</option></options></constraints><control type="list" format="integer" /></setting><setting id="offset_seconds" type="integer" label="32035">
+          <default>0</default>
+          <constraints>
+            <options>
+              <option label="32181">-30</option><option label="32182">-20</option><option label="32183">-15</option><option label="32184">-10</option><option label="32185">-8</option><option label="32186">-5</option><option label="32187">-3</option><option label="32188">-2</option><option label="32189">-1</option><option label="32190">0</option><option label="32191">1</option><option label="32192">2</option><option label="32193">3</option><option label="32194">5</option><option label="32195">8</option><option label="32196">10</option><option label="32197">15</option><option label="32198">20</option><option label="32199">30</option></options>
+          </constraints>
+          <control type="list" format="integer" />
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

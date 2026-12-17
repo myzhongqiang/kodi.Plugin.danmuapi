@@ -1,0 +1,510 @@
+# Kodi Media Center language file
+# Addon Name: Danmu API
+# Addon id: service.subtitles.danmuapi
+msgid ""
+msgstr ""
+"Language: en_gb\n"
+
+msgctxt "#32010"
+msgid "Loaded %d danmu"
+msgstr "Loaded %d danmu"
+
+msgctxt "#32011"
+msgid "No danmu matched"
+msgstr "No danmu matched"
+
+msgctxt "#32012"
+msgid "Failed to load danmu"
+msgstr "Failed to load danmu"
+
+msgctxt "#32013"
+msgid "Set the danmu_api URL in the addon settings first"
+msgstr "Set the danmu_api URL in the addon settings first"
+
+msgctxt "#32020"
+msgid "General"
+msgstr "General"
+
+msgctxt "#32021"
+msgid "danmu_api base URL (including token)"
+msgstr "danmu_api base URL (including token)"
+
+msgctxt "#32022"
+msgid "Example: https://danmu.example.com/yourtoken"
+msgstr "Example: https://danmu.example.com/yourtoken"
+
+msgctxt "#32023"
+msgid "Auto-load danmu on playback start"
+msgstr "Auto-load danmu on playback start"
+
+msgctxt "#32024"
+msgid "Show notifications"
+msgstr "Show notifications"
+
+msgctxt "#32030"
+msgid "Display"
+msgstr "Display"
+
+msgctxt "#32031"
+msgid "Font size"
+msgstr "Font size"
+
+msgctxt "#32032"
+msgid "Scroll duration (seconds)"
+msgstr "Scroll duration (seconds, lower is faster)"
+
+msgctxt "#32033"
+msgid "Max rows (0 = auto)"
+msgstr "Max rows (0 = auto)"
+
+msgctxt "#32034"
+msgid "Screen area used (%)"
+msgstr "Screen area used (%)"
+
+msgctxt "#32035"
+msgid "Time offset (seconds)"
+msgstr "Time offset (seconds)"
+
+msgctxt "#32036"
+msgid "Auto"
+msgstr "Auto"
+
+msgctxt "#32041"
+msgid "Option 36"
+msgstr "36"
+
+msgctxt "#32042"
+msgid "Option 44"
+msgstr "44"
+
+msgctxt "#32043"
+msgid "Option 52"
+msgstr "52"
+
+msgctxt "#32044"
+msgid "Option 60"
+msgstr "60"
+
+msgctxt "#32045"
+msgid "Option 72"
+msgstr "72"
+
+msgctxt "#32051"
+msgid "Option 8"
+msgstr "8"
+
+msgctxt "#32052"
+msgid "Option 10"
+msgstr "10"
+
+msgctxt "#32053"
+msgid "Option 12"
+msgstr "12"
+
+msgctxt "#32054"
+msgid "Option 15"
+msgstr "15"
+
+msgctxt "#32055"
+msgid "Option 18"
+msgstr "18"
+
+msgctxt "#32061"
+msgid "Option 10"
+msgstr "10"
+
+msgctxt "#32062"
+msgid "Option 14"
+msgstr "14"
+
+msgctxt "#32063"
+msgid "Option 18"
+msgstr "18"
+
+msgctxt "#32064"
+msgid "Option 24"
+msgstr "24"
+
+msgctxt "#32065"
+msgid "Option 30"
+msgstr "30"
+
+msgctxt "#32071"
+msgid "Option 50%"
+msgstr "50%"
+
+msgctxt "#32072"
+msgid "Option 75%"
+msgstr "75%"
+
+msgctxt "#32073"
+msgid "Option 100%"
+msgstr "100%"
+
+msgctxt "#32081"
+msgid "Option -10"
+msgstr "-10"
+
+msgctxt "#32082"
+msgid "Option -5"
+msgstr "-5"
+
+msgctxt "#32083"
+msgid "Option -2"
+msgstr "-2"
+
+msgctxt "#32084"
+msgid "Option 0"
+msgstr "0"
+
+msgctxt "#32085"
+msgid "Option 2"
+msgstr "2"
+
+msgctxt "#32086"
+msgid "Option 5"
+msgstr "5"
+
+msgctxt "#32087"
+msgid "Option 10"
+msgstr "10"
+
+msgctxt "#32101"
+msgid "Option 28"
+msgstr "28"
+
+msgctxt "#32102"
+msgid "Option 32"
+msgstr "32"
+
+msgctxt "#32103"
+msgid "Option 36"
+msgstr "36"
+
+msgctxt "#32104"
+msgid "Option 40"
+msgstr "40"
+
+msgctxt "#32105"
+msgid "Option 44"
+msgstr "44"
+
+msgctxt "#32106"
+msgid "Option 48"
+msgstr "48"
+
+msgctxt "#32107"
+msgid "Option 52"
+msgstr "52"
+
+msgctxt "#32108"
+msgid "Option 56"
+msgstr "56"
+
+msgctxt "#32109"
+msgid "Option 60"
+msgstr "60"
+
+msgctxt "#32110"
+msgid "Option 64"
+msgstr "64"
+
+msgctxt "#32111"
+msgid "Option 68"
+msgstr "68"
+
+msgctxt "#32112"
+msgid "Option 72"
+msgstr "72"
+
+msgctxt "#32113"
+msgid "Option 80"
+msgstr "80"
+
+msgctxt "#32114"
+msgid "Option 88"
+msgstr "88"
+
+msgctxt "#32115"
+msgid "Option 96"
+msgstr "96"
+
+msgctxt "#32121"
+msgid "Option 6"
+msgstr "6"
+
+msgctxt "#32122"
+msgid "Option 8"
+msgstr "8"
+
+msgctxt "#32123"
+msgid "Option 9"
+msgstr "9"
+
+msgctxt "#32124"
+msgid "Option 10"
+msgstr "10"
+
+msgctxt "#32125"
+msgid "Option 11"
+msgstr "11"
+
+msgctxt "#32126"
+msgid "Option 12"
+msgstr "12"
+
+msgctxt "#32127"
+msgid "Option 13"
+msgstr "13"
+
+msgctxt "#32128"
+msgid "Option 14"
+msgstr "14"
+
+msgctxt "#32129"
+msgid "Option 15"
+msgstr "15"
+
+msgctxt "#32130"
+msgid "Option 16"
+msgstr "16"
+
+msgctxt "#32131"
+msgid "Option 18"
+msgstr "18"
+
+msgctxt "#32132"
+msgid "Option 20"
+msgstr "20"
+
+msgctxt "#32142"
+msgid "Option 5"
+msgstr "5"
+
+msgctxt "#32143"
+msgid "Option 8"
+msgstr "8"
+
+msgctxt "#32144"
+msgid "Option 10"
+msgstr "10"
+
+msgctxt "#32145"
+msgid "Option 12"
+msgstr "12"
+
+msgctxt "#32146"
+msgid "Option 14"
+msgstr "14"
+
+msgctxt "#32147"
+msgid "Option 16"
+msgstr "16"
+
+msgctxt "#32148"
+msgid "Option 18"
+msgstr "18"
+
+msgctxt "#32149"
+msgid "Option 20"
+msgstr "20"
+
+msgctxt "#32150"
+msgid "Option 22"
+msgstr "22"
+
+msgctxt "#32151"
+msgid "Option 24"
+msgstr "24"
+
+msgctxt "#32152"
+msgid "Option 26"
+msgstr "26"
+
+msgctxt "#32153"
+msgid "Option 28"
+msgstr "28"
+
+msgctxt "#32154"
+msgid "Option 30"
+msgstr "30"
+
+msgctxt "#32155"
+msgid "Option 35"
+msgstr "35"
+
+msgctxt "#32156"
+msgid "Option 40"
+msgstr "40"
+
+msgctxt "#32161"
+msgid "Option 30%"
+msgstr "30%"
+
+msgctxt "#32162"
+msgid "Option 40%"
+msgstr "40%"
+
+msgctxt "#32163"
+msgid "Option 50%"
+msgstr "50%"
+
+msgctxt "#32164"
+msgid "Option 60%"
+msgstr "60%"
+
+msgctxt "#32165"
+msgid "Option 70%"
+msgstr "70%"
+
+msgctxt "#32166"
+msgid "Option 75%"
+msgstr "75%"
+
+msgctxt "#32167"
+msgid "Option 80%"
+msgstr "80%"
+
+msgctxt "#32168"
+msgid "Option 90%"
+msgstr "90%"
+
+msgctxt "#32169"
+msgid "Option 100%"
+msgstr "100%"
+
+msgctxt "#32181"
+msgid "Option -30"
+msgstr "-30"
+
+msgctxt "#32182"
+msgid "Option -20"
+msgstr "-20"
+
+msgctxt "#32183"
+msgid "Option -15"
+msgstr "-15"
+
+msgctxt "#32184"
+msgid "Option -10"
+msgstr "-10"
+
+msgctxt "#32185"
+msgid "Option -8"
+msgstr "-8"
+
+msgctxt "#32186"
+msgid "Option -5"
+msgstr "-5"
+
+msgctxt "#32187"
+msgid "Option -3"
+msgstr "-3"
+
+msgctxt "#32188"
+msgid "Option -2"
+msgstr "-2"
+
+msgctxt "#32189"
+msgid "Option -1"
+msgstr "-1"
+
+msgctxt "#32190"
+msgid "Option 0"
+msgstr "0"
+
+msgctxt "#32191"
+msgid "Option 1"
+msgstr "1"
+
+msgctxt "#32192"
+msgid "Option 2"
+msgstr "2"
+
+msgctxt "#32193"
+msgid "Option 3"
+msgstr "3"
+
+msgctxt "#32194"
+msgid "Option 5"
+msgstr "5"
+
+msgctxt "#32195"
+msgid "Option 8"
+msgstr "8"
+
+msgctxt "#32196"
+msgid "Option 10"
+msgstr "10"
+
+msgctxt "#32197"
+msgid "Option 15"
+msgstr "15"
+
+msgctxt "#32198"
+msgid "Option 20"
+msgstr "20"
+
+msgctxt "#32199"
+msgid "Option 30"
+msgstr "30"
+
+msgctxt "#32037"
+msgid "Danmu opacity"
+msgstr "Danmu opacity"
+
+msgctxt "#32201"
+msgid "Option 100%"
+msgstr "100%"
+
+msgctxt "#32202"
+msgid "Option 95%"
+msgstr "95%"
+
+msgctxt "#32203"
+msgid "Option 90%"
+msgstr "90%"
+
+msgctxt "#32204"
+msgid "Option 85%"
+msgstr "85%"
+
+msgctxt "#32205"
+msgid "Option 80%"
+msgstr "80%"
+
+msgctxt "#32206"
+msgid "Option 75%"
+msgstr "75%"
+
+msgctxt "#32207"
+msgid "Option 70%"
+msgstr "70%"
+
+msgctxt "#32208"
+msgid "Option 60%"
+msgstr "60%"
+
+msgctxt "#32209"
+msgid "Option 50%"
+msgstr "50%"
+
+msgctxt "#32210"
+msgid "Option 40%"
+msgstr "40%"
+
+msgctxt "#32211"
+msgid "Option 30%"
+msgstr "30%"
+
+msgctxt "#32014"
+msgid "Reason: %s"
+msgstr "Reason: %s"
+
+msgctxt "#32157"
+msgid "3"
+msgstr "3"
+
+msgctxt "#32158"
+msgid "4"
+msgstr "4"
